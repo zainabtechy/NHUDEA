@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- same as index.html, but change the title: -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NHÛDEA | A New Standard of Presence</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Jost:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/queries.css" />
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <title>Discover | NHÛDEA</title>
+  </head>
+
+  <body>
+    <!-- announcement bar: copy from index.html -->
+    <!-- header: copy from index.html -->
+
+    <div class="announcement">
+      <p>
+        Free shipping on orders over ₦100,000 | Nationwide &amp; international
+        shipping
+      </p>
+    </div>
+
+    <header class="header">
+      <button class="btn-mobile-nav" aria-label="Toggle menu">
+        <ion-icon class="icon icon-mobile-nav" name="menu-outline"></ion-icon>
+        <ion-icon class="icon icon-mobile-nav" name="close-outline"></ion-icon>
+      </button>
+
+      <nav class="nav-left">
+        <ul class="main-nav-list">
+          <li><a class="main-nav-link" href="shop.html">Shop</a></li>
+          <li><a class="main-nav-link" href="discover.html">Discover</a></li>
+        </ul>
+      </nav>
+
+      <a href="index.html" class="logo">
+        <span class="logo-name">NHÛDEA</span>
+        <span class="logo-tagline">A new standard of presence</span>
+      </a>
+
+      <nav class="nav-right">
+        <ul class="main-nav-list">
+          <li><a class="main-nav-link" href="journal.html">Journal</a></li>
+          <li>
+            <button class="main-nav-link btn-distributor">Distributors</button>
+          </li>
+        </ul>
+
+        <button class="btn-icon" aria-label="Search">
+          <ion-icon class="icon" name="search-outline"></ion-icon>
+        </button>
+        <button class="btn-icon btn-cart" aria-label="Open cart">
+          <ion-icon class="icon" name="bag-outline"></ion-icon>
+          <span class="cart-count">0</span>
+        </button>
+      </nav>
+
+      <nav class="mobile-nav" aria-label="Mobile">
+        <ul>
+          <li><a class="mobile-nav-link" href="shop.html">Shop</a></li>
+          <li><a class="mobile-nav-link" href="discover.html">Discover</a></li>
+          <li><a class="mobile-nav-link" href="journal.html">Journal</a></li>
+          <li>
+            <button class="mobile-nav-link btn-distributor">
+              Distributors
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <main>
+        <section class="section-page-head">
+          <div class="container">
+            <h1 class="heading-page">Discover your scent</h1>
+            <p class="page-text">
+              Answer a few quick questions and we’ll find the fragrance that
+              matches you.
+            </p>
+          </div>
+        </section>
+
+        <section class="section-quiz">
+          <div class="container">
+            <div class="quiz">
+              <div class="quiz-box">
+                <p class="quiz-progress"></p>
+                <h2 class="quiz-question"></h2>
+                <div class="quiz-options"></div>
+              </div>
+
+              <div class="quiz-result hidden"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <a href="index.html" class="logo">
+            <span class="logo-name">NHÛDEA</span>
+            <span class="logo-tagline">A new standard of presence</span>
+          </a>
+
+          <nav>
+            <ul class="footer-nav">
+              <li><a class="footer-link" href="shop.html">Shop</a></li>
+              <li>
+                <a class="footer-link" href="discover.html">Discover</a>
+              </li>
+              <li><a class="footer-link" href="journal.html">Journal</a></li>
+              <li>
+                <button class="footer-link btn-distributor">
+                  Distributors
+                </button>
+              </li>
+              <li><a class="footer-link" href="#">Help &amp; Contact</a></li>
+            </ul>
+          </nav>
+
+          <ul class="social-list">
+            <li>
+              <a class="social-link" href="#" aria-label="Instagram">
+                <ion-icon name="logo-instagram"></ion-icon>
+              </a>
+            </li>
+            <li>
+              <a class="social-link" href="#" aria-label="TikTok">
+                <ion-icon name="logo-tiktok"></ion-icon>
+              </a>
+            </li>
+            <li>
+              <a class="social-link" href="#" aria-label="X">
+                <ion-icon name="logo-twitter"></ion-icon>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">© 2026 NHÛDEA. All rights reserved.</p>
+
+          <ul class="legal-list">
+            <li><a class="footer-link" href="#">Privacy Policy</a></li>
+            <li>
+              <a class="footer-link" href="#">Terms &amp; Conditions</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal hidden">
+      <button class="btn-close-modal" aria-label="Close">&times;</button>
+
+      <h2 class="heading-card">Become a distributor</h2>
+      <p class="modal-text">
+        Tell us a bit about yourself and we’ll get back to you on WhatsApp.
+      </p>
+
+      <form class="modal-form">
+        <label for="distributor-name">Full name</label>
+        <input
+          id="distributor-name"
+          type="text"
+          name="name"
+          placeholder="Your full name"
+          required
+        />
+
+        <label for="distributor-phone">Phone number</label>
+        <input
+          id="distributor-phone"
+          type="tel"
+          name="phone"
+          placeholder="0801 234 5678"
+          required
+        />
+
+        <label for="distributor-city">City</label>
+        <input
+          id="distributor-city"
+          type="text"
+          name="city"
+          placeholder="Where are you based?"
+          required
+        />
+
+        <label for="distributor-message"
+          >Why do you want to partner with us?</label
+        >
+        <textarea
+          id="distributor-message"
+          name="message"
+          rows="4"
+          placeholder="Tell us about your business or community"
+        ></textarea>
+
+        <button type="submit" class="btn btn--full">Send application</button>
+      </form>
+    </div>
+
+    <div class="overlay hidden"></div>
+
+    <aside class="cart" aria-label="Shopping cart">
+      <div class="cart-head">
+        <h2 class="cart-title">Your cart</h2>
+        <button class="btn-close-cart" aria-label="Close cart">&times;</button>
+      </div>
+
+      <div class="cart-body">
+        <p class="cart-empty">Your cart is empty.</p>
+        <ul class="cart-items"></ul>
+      </div>
+
+      <div class="cart-footer hidden">
+        <p class="cart-total">
+          <span>Total</span>
+          <span class="cart-total-price">₦0</span>
+        </p>
+
+        <form class="cart-form">
+          <label for="cart-name">Full name</label>
+          <input id="cart-name" type="text" name="name" required />
+
+          <label for="cart-phone">Phone number</label>
+          <input id="cart-phone" type="tel" name="phone" required />
+
+          <label for="cart-address">Delivery address</label>
+          <textarea
+            id="cart-address"
+            name="address"
+            rows="3"
+            required
+          ></textarea>
+
+          <button type="submit" class="btn btn--full">Order on WhatsApp</button>
+        </form>
+      </div>
+    </aside>
+
+    <div class="cart-overlay hidden"></div>
+
+    <script src="js/products.js"></script>
+    <script src="js/quiz.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
