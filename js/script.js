@@ -116,11 +116,10 @@ const btnOpenCart = document.querySelector(".btn-cart");
 const btnCloseCart = document.querySelector(".btn-close-cart");
 const cartItemsEl = document.querySelector(".cart-items");
 const cartEmpty = document.querySelector(".cart-empty");
-const cartFooter = document.querySelector(".cart-footer");
 const cartTotalEl = document.querySelector(".cart-total-price");
 const cartCountEl = document.querySelector(".cart-count");
-const cartForm = document.querySelector(".cart-form");
-
+const btnCheckout = document.querySelector(".btn-checkout");
+const btnClearCart = document.querySelector(".btn-clear-cart");
 let cart = [];
 
 // Save and load
@@ -196,7 +195,8 @@ const renderCart = function () {
   cartCountEl.textContent = count;
 
   cartEmpty.classList.toggle("hidden", cart.length > 0);
-  cartFooter.classList.toggle("hidden", cart.length === 0);
+btnCheckout.disabled = cart.length === 0;
+btnClearCart.disabled = cart.length === 0;
 };
 
 // Add to cart
@@ -234,9 +234,15 @@ cartItemsEl.addEventListener("click", function (e) {
   renderCart();
 });
 
-// Send the order to WhatsApp
-cartForm.addEventListener("submit", function (e) {
-  e.preventDefault();
+// Clear the cart
+btnClearCart.addEventListener("click", function () {
+  cart = [];
+  saveCart();
+  renderCart();
+});
+
+// Checkout on WhatsApp
+btnCheckout.addEventListener("click", function () {
   if (cart.length === 0) return;
 
   let total = 0;
@@ -250,27 +256,15 @@ cartForm.addEventListener("submit", function (e) {
     lines += `• ${product.name} (${product.size}) x${item.qty} - ${formatPrice(subtotal)}\n`;
   });
 
-  const name = cartForm.elements.name.value;
-  const phone = cartForm.elements.phone.value;
-  const address = cartForm.elements.address.value;
-
   const text = `Hello NHÛDEA, I'd like to place an order:
 
 ${lines}
 Total: ${formatPrice(total)}
 
-Name: ${name}
-Phone: ${phone}
-Delivery address: ${address}`;
+Please confirm availability, delivery fee and payment details.`;
 
   const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
   window.open(url, "_blank");
-
-  cart = [];
-  saveCart();
-  renderCart();
-  cartForm.reset();
-  closeCart();
 });
 
 // Start
@@ -530,6 +524,19 @@ if (quizEl) {
 
   startQuiz();
 }
+
+///////////////////////////////////////////////////////
+// WHATSAPP CHAT
+
+const btnChat = document.querySelector(".btn-chat");
+
+btnChat.addEventListener("click", function () {
+  const text = "Hi NHÛDEA, I'd love to make an enquiry.";
+  const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
+
+  window.open(url, "_blank");
+});
+
 
 ///////////////////////////////////////////////////////
 // REVEAL SECTIONS ON SCROLL

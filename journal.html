@@ -231,37 +231,36 @@
       </div>
 
       <div class="cart-body">
-        <p class="cart-empty">Your cart is empty.</p>
+        <div class="cart-empty">
+          <ion-icon class="cart-empty-icon" name="bag-outline"></ion-icon>
+          <p class="cart-empty-title">Your cart is empty</p>
+          <p class="cart-empty-text">
+            Browse products and tap “Add to cart” to get started.
+          </p>
+        </div>
         <ul class="cart-items"></ul>
       </div>
 
-      <div class="cart-footer hidden">
+      <div class="cart-footer">
         <p class="cart-total">
-          <span>Total</span>
+          <span>Subtotal</span>
           <span class="cart-total-price">₦0</span>
         </p>
 
-        <form class="cart-form">
-          <label for="cart-name">Full name</label>
-          <input id="cart-name" type="text" name="name" required />
+        <button class="btn btn--full btn-checkout" disabled>
+          <ion-icon name="logo-whatsapp"></ion-icon>
+          Checkout via WhatsApp
+        </button>
 
-          <label for="cart-phone">Phone number</label>
-          <input id="cart-phone" type="tel" name="phone" required />
-
-          <label for="cart-address">Delivery address</label>
-          <textarea
-            id="cart-address"
-            name="address"
-            rows="3"
-            required
-          ></textarea>
-
-          <button type="submit" class="btn btn--full">Order on WhatsApp</button>
-        </form>
+        <button class="btn-clear-cart" disabled>Clear cart</button>
       </div>
     </aside>
 
     <div class="cart-overlay hidden"></div>
+
+    <button class="btn-chat" aria-label="Chat with us on WhatsApp">
+      <ion-icon name="logo-whatsapp"></ion-icon>
+    </button>
 
     <script src="js/products.js"></script>
     <script src="js/posts.js"></script>
